@@ -195,7 +195,7 @@
             </tagsDecl>
         </encodingDesc>
         <revisionDesc>
-            <change>Last updated 02 November 2026</change>
+            <change>Last updated 03 December 2026</change>
         </revisionDesc>
     </teiHeader>
     <text>
@@ -533,7 +533,7 @@
                 <l n="213"><anchor resp="Rajna" n="210"/><seg>En quel zorno avè l'onore e lo presio</seg></l>
                 <l n="214"><seg>de tuta zente Berardo lo pro <ex rend="italic">et</ex>
                         l'ardito;</seg></l>
-                <l n="215"><seg>e l'altro zorno apresso, el terzo così è.</seg></l>
+                <l n="215"><seg>e l'altro zorno apresso, e·l terzo così è.</seg><note xml:id="t215"/></l>
                 <l n="216"><seg>May lo quarto zorno lo re, volontaroso</seg></l>
                 <l n="217"><seg>che el grande honore che avea Berardo aquistado</seg></l>
                 <l n="218"><anchor resp="Rajna" n="215"/><seg>abatù fose e del tuto ca</seg>zeto,</l>
@@ -2831,7 +2831,7 @@
                 <l n="1593">El se tornò i<ex rend="italic">n</ex> soue tere; eio torn<seg>ay a mia
                     ligione</seg>.<note xml:id="t1593"/></l>
                 <!--Stengel transcription 075-->
-                <l n="1594">za più no·l vite né de luy n'oldỳ p<seg>arlare s<ex rend="italic"
+                <l n="1594">zà più no·l vite né de luy n'oldỳ p<seg>arlare s<ex rend="italic"
                     >er</ex>mone</seg>.<note xml:id="t1594"/></l>
                 <l n="1595">De tal <ex rend="italic">com</ex>pagnia ora i<ex rend="italic"
                     >n</ex>dreto se tolemo;</l>
@@ -10768,7 +10768,7 @@
                 <l n="7396">Quysty lì veneno, en altra parte vano;</l>
                 <l n="7397">le grifon se lo lasono, verso de lor zirono,</l>
                 <l n="7398">oltra y<ex rend="italic">n</ex> lo maro el fogo li zeta senza
-                    dotanza.<note xml:id="t7398"/></l>
+                    dotanza.</l>
                 <l n="7399"><anchor resp="Rajna" n="7370"/>Coluy sofrỳ afano più d'una zorna al dr<seg>ito</seg>.</l>
                 <l n="7400">De l'andar no<ex rend="italic">n</ex> lasa Ugo p<ex rend="italic"
                         >er</ex> chaldo né p<ex rend="italic">er</ex> fre<seg>do</seg>;</l>
@@ -10794,7 +10794,7 @@
                 <l n="7415">e lo celo e la tera, zascun <ex rend="italic">con</ex> più <seg>pono</seg>.</l>
                 <l n="7416">Oldite che feze lo <ex rend="italic">con</ex>te a quel p<seg>onto</seg>:</l>
                 <l n="7417"><milestone n="112R" unit="fol."/><seg>nulle pezore y<ex rend="italic"
-                    >n</ex>presse e de zò no<ex rend="italic">n</ex> apresia</seg>.<note xml:id="t7417"/></l>
+                    >n</ex> presse e de zò no<ex rend="italic">n</ex> apresia</seg>.<note xml:id="t7417"/></l>
                 <l n="7418"><seg>Al camy<ex rend="italic">n</ex> se arestò come combatre doveseno;</seg></l>
                 <l n="7419"><anchor resp="Rajna" n="7390"/><seg>cosỳ feze li osely, ché zascun le percote.</seg></l>
             </lg>
@@ -11062,7 +11062,7 @@
                     luntano</seg>;<note xml:id="t7592"/></l>
                 <l n="7593">nuy li apelemo li animaly tuty santy.</l>
                 <l n="7594"><anchor resp="Rajna" n="7565"/>Zascun ano de vero, lo zorno del vern<seg>ardy santo</seg></l>
-                <l n="7595">Adam et <ex rend="italic">A</ex>noe com altry homeny sa<seg>nty</seg>,</l>
+                <l n="7595">Adam et <ex rend="italic">A</ex>noe com altry homeny sa<seg>nty</seg>,<note xml:id="t7595"/></l>
                 <l n="7596">che certamente fono y<ex rend="italic">n</ex> la verase le<seg>ze credente</seg>,</l>
                 <!-- Rajna notebook 118 verso -->
                 <l n="7597">vene a visitare l'Archa che lor ama<seg>no tanto</seg>.</l>
@@ -11111,7 +11111,7 @@
                     >er</ex>vente;<note xml:id="t7627"/></l>
                 <!-- Rajna notebook 119 recto -->
                 <l n="7628"><seg>y<ex rend="italic">n</ex>n-Alesa</seg>ndria fo morto al gra<ex rend="italic"
-                        >n</ex> tornire.</l>
+                    >n</ex> tornire.<note xml:id="t7628"/></l>
                 <l n="7629"><anchor resp="Rajna" n="7600"/><seg>Mio p</seg>adre avè nome li bero de Zavarise;</l>
                 <l n="7630"><seg>eio per no</seg>me sono apelà Y<ex rend="italic">n</ex>rigo.</l>
                 <l n="7631"><seg>Oramay</seg> ne fa <num rend="smallcaps">.xv.</num> any <num rend="smallcaps">.ii.</num> mesi<note xml:id="t7631"/></l>
@@ -11119,7 +11119,7 @@
                     cosỳ<note xml:id="t7632"/></l>
                 <l n="7633"><seg>en recorda</seg>nza de Dio e del Crozefiso benedeto,</l>
                 <l n="7634"><anchor resp="Rajna" n="7605"/><seg>a Roma fuy a l</seg>'Archa de Santo Petro e feze mia oferta;<note xml:id="t7634"/></l>
-                <l n="7635"><seg>a santo Pao</seg>lo fo p<ex rend="italic">er</ex> me ravesitado.</l>
+                <l n="7635"><seg>a santo Pao</seg>lo fo p<ex rend="italic">er</ex> me ravesitado.<note xml:id="t7635"/></l>
                 <!--Stengel transcription 332-->
                 <l n="7636"><seg>De lỳ me p</seg>artỳ quando eio avè lo p<ex rend="italic">er</ex>do<ex rend="italic">n</ex> preso,<note xml:id="t7636"/></l>
                 <l n="7637"><seg>a santo Jach</seg>omo feze p<ex rend="italic">er</ex> my el chamino,</l>
@@ -11225,7 +11225,7 @@
                     >n</ex>de,</l>
                 <l n="7706"><seg>zà n</seg>on porò a<ex rend="italic">com</ex>pire se miraclo no<ex
                         rend="italic">n</ex>n-è.</l>
-                <l n="7707"><seg>La è ben</seg> una montagna tuta quanta ardente;<note xml:id="t7707"/></l>
+                <l n="7707"><seg>La è ben</seg> *una montagna tuta quanta ardente;<note xml:id="t7707"/></l>
                 <l n="7708"><seg><num rend="smallcaps">.viii.</num> ra</seg>my sono d'enferno donda li danà vane.</l>
                 <l n="7709"><anchor resp="Rajna" n="7680"/><seg>Li gran br</seg>ay e li gran cridy lì s'olderano.</l>
                 <l n="7710"><seg>S'el fose y<ex rend="italic">n</ex></seg>semble tute le campane del mondo,<note xml:id="t7710"/></l>
@@ -11285,7 +11285,7 @@
                     f<seg>a</seg>.</l>
                 <l n="7750">Solo del holdire tuta la charne ly grisola,<note xml:id="t7750"/></l>
                 <l n="7751">mé lo <ex rend="italic">con</ex>te asay lor conforta.<note xml:id="t7751"/></l>
-                <l n="7752">"Vedemo d'andare hora may," zascun de lor p<seg>a<ex rend="italic">r</ex>la</seg>,<note xml:id="t7752"/></l>
+                <l n="7752">"Vedemo d'andare hora may," zascun de lor pa<seg><ex rend="italic">r</ex>la</seg>,<note xml:id="t7752"/></l>
                 <l n="7753">"la via siè longa a montare, nuy el sapiamo;</l>
                 <l n="7754"><anchor resp="Rajna" n="7725"/>ben seremo lasy quando seremo lasù ond<seg>a 'la sta</seg>,<note xml:id="t7754"/></l>
                 <!-- Rajna notebook 121 recto -->
@@ -11389,13 +11389,13 @@
                 <l n="7823"><anchor resp="Rajna" n="7795"/><seg>E perzò sono quisty animaly ar</seg>adunaty.</l>
                 <l n="7824"><seg>Se àno asentimento</seg> che Dio ly à ama<seg>istraty</seg></l>
                 <l n="7825"><seg>e fano honore al</seg> santo Padre, e p<ex rend="italic">er</ex>zò sono quỳ
-                    du<seg>naty</seg>.</l>
+                    du<seg>naty</seg>.<note xml:id="t7825"/></l>
                 <l n="7826"><seg>Anze li razy del so</seg>le quando el serà levato</l>
                 <l n="7827"><seg>desopra qu</seg>esta montagna tuty quante le vederite.<note xml:id="t7827"/></l>
                 <l n="7828"><anchor resp="Rajna" n="7800"/><seg>Cum ca</seg>nty de meludie mé no<ex rend="italic">n</ex> le
                     vedirite</l>
                 <l n="7829"><seg>alcuna</seg> volta, pur vedere li porite</l>
-                <l n="7830"><seg>apertam</seg>ente mé parlare non li porite.<note xml:id="t7830"/></l>
+                <l n="7830"><seg>apertam</seg>ente mé parlare non li porite.</l>
                 <l n="7831"><seg>Y<ex rend="italic">n</ex> lo stare e</seg> y<ex rend="italic">n</ex> l'andare
                     soy sembiante afegurare</l>
                 <l n="7832"><seg><ex rend="angle">li porite</ex>in tre</seg> mainere com fuo soa etade.<note xml:id="t7832"/></l>
@@ -11560,8 +11560,8 @@
                 <l n="7932"><seg>Da l'un lato</seg> siè lo maro, da l'altra pa<ex rend="italic">r</ex>ete batea
                     un fiume:</l>
                 <l n="7933"><seg>dal piè de</seg> questa montagna un fiume andava.</l>
-                <l n="7934"><anchor resp="Rajna" n="7905"/><seg>Hugo guard</seg>ò; quà zò è un fiume chy core doncha,<note xml:id="t7934"/></l>
-                <l n="7935"><seg>che achoste la</seg> montagna e lỳ se perdea;<note xml:id="t7935"/></l>
+                <l n="7934"><anchor resp="Rajna" n="7905"/><seg>Hugo guard</seg>ò; quà zò è un fiume chy core doncha,</l>
+                <l n="7935"><seg>che achoste la</seg> montagna e lỳ *se perdea;<note xml:id="t7935"/></l>
                 <l n="7936"><seg>per soto tera</seg> el va, no<ex rend="italic">n</ex> se sa possa onda el
                     vada.</l>
                 <l n="7937"><seg>A le <num rend="smallcaps">.iii.</num> fraty</seg> el domandò se lor sano como 'l à nome,</l>
@@ -11730,7 +11730,7 @@
                         rend="italic">n</ex>do.</l>
                 <l n="8044"><anchor resp="Rajna" n="8015"/><seg>Molty t</seg>ormenty abiamo, mé de pezor ge ne sono.</l>
                 <l n="8045"><seg>Uno yo</seg> ve diroy; li altry nuy tasiremo,</l>
-                <l n="8046"><seg>che a v</seg>uy no<ex rend="italic">n</ex> faria niete se tuty ly <ex
+                <l n="8046"><seg>che a v</seg>uy no<ex rend="italic">n</ex> faria nie<ex rend="angle">n</ex>te se tuty ly <ex
                     rend="italic">con</ex>tasemo.<note xml:id="t8046"/></l>
                 <l n="8047"><seg>En ayra</seg> e y<ex rend="italic">n</ex> maro fazemo nostra peschasone:</l>
                 <l n="8048"><seg>cosỳ</seg> como li onde nuy ne mena, e cosỳ nuy andiamo;<note xml:id="t8048"/></l>
@@ -11780,7 +11780,7 @@
                     se'<seg>n vano</seg>.</l>
                 <l n="8080">Molty zorny el cavalchò ch'el no<ex rend="italic">n</ex> fo a
                     d<seg>esasio</seg>;</l>
-                <l n="8081"><seg>e si</seg> aveva veduto des aventure gra<ex rend="italic">n</ex><seg>de asie</seg>,<note xml:id="t8081"/></l>
+                <l n="8081">e sia aveva veduto des aventure gra<ex rend="italic">n</ex><seg>de aseie</seg>,<note xml:id="t8081"/></l>
                 <l n="8082">che se Yh<ex rend="italic">es</ex>ù Criste no<ex rend="italic">n</ex> li
                     fose yn altorio al p<seg>resente</seg>,</l>
                 <l n="8083">ben ve dicho de vero, no<ex rend="italic">n</ex> li averia pasate
@@ -11843,7 +11843,7 @@
                         rend="italic">er</ex> male:</l>
                 <l n="8123">"<seg>Se mori</seg>re hora dovese, no<ex rend="italic">n</ex> farò ponto
                     arestasone</l>
-                <l n="8124"><seg>mé pu</seg>ro avante no<ex rend="italic">n</ex> serà mia via tenuta,<note xml:id="t8124"/></l>
+                <l n="8124"><seg>mé pu</seg>ro avante *serà mia via tenuta,<note xml:id="t8124"/></l>
                 <l n="8125"><anchor resp="Rajna" n="8095"/><seg>che la</seg> voio a<ex rend="italic">com</ex>plire com homo mortale
                     pose piùe."</l>
                 <l n="8126"><seg>Segna</seg> suo viso e soa via à pur prenduta;</l>
@@ -11906,7 +11906,7 @@
                 <l n="8161"><seg>H</seg>ugo<ex rend="italic">n</ex> se leva yn astante e pos<seg>a se
                     signò</seg><note xml:id="t8161"/></l>
                 <!-- Rajna notebook 127 verso -->
-                <l n="8162"><note xml:id="t8162.1"/>e guardò sopra la fonte e vite u<seg>no arboro longo</seg><note xml:id="t8162.2"/></l>
+                <l n="8162">e guardò sopra la fonte e vite u<seg>no arboro longo</seg><note xml:id="t8162"/></l>
                 <l n="8163">che sopra la fonte era piantato <seg><ex rend="italic">e</ex>d era tuto
                     secho</seg>,<note xml:id="t8163"/></l>              
                 <l n="8164"><milestone n="123R" unit="fol."/><seg>e .3. radize avea piantato sopra la
@@ -11951,7 +11951,7 @@
                 <l n="8191">"<seg>Volontera</seg>," dize lor, "domandate che te piaze.</l>
                 <l n="8192"><seg>Eio sono E</seg>noc, ancora so te vivo,</l>
                 <l n="8193"><seg>e questo siè</seg> Helia, cosỳ siamo chiamaty de vero,</l>
-                <l n="8194"><seg>e quỳ demo</seg>remo e più avante noi te diremo.<note xml:id="t8194"/></l>
+                <l n="8194"><seg>e quỳ demo</seg>remo e più avante n<seg>u</seg>i te diremo.<note xml:id="t8194"/></l>
                 <l n="8195"><anchor resp="Rajna" n="8165"/><seg>Questo locho</seg> de vero volio che sapiate, amigo,</l>
                 <l n="8196"><seg>Tera de Pro</seg>mysione ly dize li nostry antigy;</l>
                 <l n="8197"><seg>docente lige</seg> el è longa per vero.</l>
@@ -11961,7 +11961,7 @@
                     fa deviso,</l>
                 <l n="8201"><seg>Paradiso teresto</seg> siè, honda Adam feze el falimento.</l>
                 <l n="8202"><seg>E là non pò en</seg>trare homo che sia vivo,</l>
-                <l n="8203"><seg>afora nuy che Dio</seg> a nuy n'à comesso:<note xml:id="t8203"/></l>
+                <l n="8203"><seg>afora nuy, che Dio</seg> a nuy n'à comesso:<note xml:id="t8203"/></l>
                 <l n="8204"><seg>guardian nuy ne</seg> siamo e de toa venuta y<ex rend="italic"
                     >n</ex>tendesemo."</l>
                 <l n="8205"><anchor resp="Rajna" n="8175"/><seg>Apresso, una gran p</seg>arte del l'esere li va <ex rend="italic"
@@ -12087,7 +12087,7 @@
                 <l n="8285"><anchor resp="Rajna" n="8255"/>De vespre et galavron tuta l'aira a cop<seg>rir come<ex rend="italic"
                         >n</ex>za;</seg></l>
                 <l n="8286">de soto tera sorzeva, mostrava lor sembia<seg>nte</seg>.<note xml:id="t8286"/></l>
-                <l n="8287">Quando Ugo<ex rend="italic">n</ex> vite cosỳ, al cavalo de Costa<ex rend="angle">n</ex>ze;</l>
+                <l n="8287">Quando Ugo<ex rend="italic">n</ex> vite cosỳ, al cavalo de Costa<ex rend="angle">n</ex>ze;<note xml:id="t8287"/></l>
                 <l n="8288">tosto avè al coro che no<ex rend="italic">n</ex> feze tardanza.<note xml:id="t8288"/></l>
                 <l n="8289">Desopra era montà e fo gra<ex rend="italic">n</ex>de yranza;</l>
                 <l n="8290"><anchor resp="Rajna" n="8260"/>com più el va avante, più el vite roganza.<note xml:id="t8290"/></l>
@@ -12232,7 +12232,7 @@
                 <l n="8394">che ben credo, se vero sono le scrite,</l>
                 <l n="8395"><anchor resp="Rajna" n="8365"/> che la questa chi è zurà per my</l>
                 <l n="8396">zamay non <ex rend="italic">com</ex>pirò; perzò sonto <ex rend="italic"
-                    >con</ex>sy <ex rend="italic">con</ex>quisso.<note xml:id="t8396"/></l>
+                    >con</ex>sỳ <ex rend="italic">con</ex>quisso.<note xml:id="t8396"/></l>
                 <l n="8397">Ay, lasso, pecadore, perché fuy departito</l>
                 <l n="8398">da Enoche et Elie, che grande honore me fezea?<note xml:id="t8398"/></l>
                 <l n="8399">Dio me <ex rend="italic">con</ex>seie; or me chiamo repentito."</l>
@@ -12295,18 +12295,17 @@
                 <!-- Rajna notebook 132 recto -->
                 <l n="8443"><seg>lo chapelo el</seg> suo capo non vale una latuga,</l>
                 <l n="8444"><seg>li ochy ave</seg>a pizoly com sscura vista,</l>
-                <l n="8445"><anchor resp="Rajna" n="8415"/><seg>la bocha lar</seg><ex rend="italic">g</ex>a, la dentadura cornuta,<note xml:id="t8445"/></l>
+                <l n="8445"><anchor resp="Rajna" n="8415"/><seg>la bocha lar</seg>ga, la dentadura cornuta,</l>
                 <l n="8446"><seg>aversaryo se</seg>mbiante che d'inferno pare y<ex rend="italic">n</ex>sito.<note xml:id="t8446"/></l>
                 <l n="8447"><seg>De soto la lai</seg>de chiere una de le man tenea,</l>
                 <l n="8448"><seg>com l'altra c</seg>igna e tene la bocha muta.</l>
                 <l n="8449"><seg>Ugo<ex rend="italic">n</ex> lo vede, per</seg> luy no<ex rend="italic">n</ex> se remuda,</l>
                 <l n="8450"><anchor resp="Rajna" n="8420"/><seg>e possa dize a</seg>vante: "Santa, <q rend="bold" xml:lang="la">ave Maria</q>,</l>
                 <l n="8451"><milestone n="127V" unit="fol."/><seg>zà homo cosỳ <ex rend="italic"
-                        >con</ex>trafato no<ex rend="italic">n</ex> vite y<ex rend="italic">n</ex>
-                    mia venuta."</seg><note xml:id="t8451"/></l>
+                        >con</ex>trafato no<ex rend="italic">n</ex> vite y<ex rend="italic">n</ex> mia venuta."</seg><note xml:id="t8451"/></l>
                 <l n="8452"><seg>Segna el suo visso e possa dize Ugone:</seg></l>
                 <!--Stengel transcription 355-->
-                <l n="8453"><seg>"Forma d'omo vuy, non say se l'è nasuto."</seg><note xml:id="t8453"/></l>
+                <l n="8453"><seg>"Forma d'omo vuy, non say s'el è nasuto."</seg><note xml:id="t8453"/></l>
                 <l n="8454"><seg>Alora s'aprosima a la</seg> vista <seg>oribele</seg></l>
                 <l n="8455"><anchor resp="Rajna" n="8425"/><seg>e dite, "Che fay y<ex rend="italic">n</ex></seg> questo locho
                     perdud<seg>o</seg>?<note xml:id="t8455"/></l>
@@ -12404,7 +12403,7 @@
                 <l n="8521">"Non farò," dize Ugo, "per santo Nicholò!<note xml:id="t8521"/></l>
                 <l n="8522">parte-te de quỳ ora, felon e malvase."</l>
                 <l n="8523"><milestone n="129R" unit="fol."/><seg>E quelo li responde: "Ora quỳ te romaray;</seg></l>
-                <l n="8524"><seg>oramay a toa ventura e tuo pericholo te lasy."</seg></l>
+                <l n="8524"><seg>oramay a toa ventura e tuo pericholo te lasy."</seg><note xml:id="t8524"/></l>
                 <!--Stengel transcription missing 8525-10320-->
             </lg>
             <lg type="laisse" n="341">
@@ -12415,7 +12414,7 @@
                 <l n="8528"><seg>più sufizente</seg> de ty me y<ex rend="italic">n</ex>viarà adoncha,</l>
                 <l n="8529"><seg>va-te-ne a to</seg>a via e più no<ex rend="italic">n</ex> me dare y<ex
                         rend="italic">m</ex>paze.</l>
-                <l n="8530"><anchor resp="Rajna" n="8500"/><seg>S'el piaze</seg> a Dio, bene averò gaurisone,<note xml:id="t8530"/></l>
+                <l n="8530"><anchor resp="Rajna" n="8500"/><seg>S'el piaze</seg> a Dio, bene averò guarisone,<note xml:id="t8530"/></l>
                 <l n="8531"><seg>cosỳ com</seg>o coluy chi va a bona y<ex rend="italic">n</ex>tenzione</l>
                 <l n="8532"><seg>e ché az</seg>o a fornire lo mesazo de Carlone."<note xml:id="t8532"/></l>
                 <!-- Rajna notebook 133 verso -->
@@ -12680,7 +12679,7 @@
                 <l n="8729"><seg>zascun</seg>a note a my la squaraguaita a my tocava.<note xml:id="t8729"/></l>
                 <l n="8730"><seg>Un fals</seg>o sperito chy avea de l'ovra y<ex rend="italic">n</ex>noia<note xml:id="t8730"/></l>
                 <l n="8731"><anchor resp="Rajna" n="8700"/><seg>lo desfaze</seg>a a my dormando tutafiada.</l>
-                <l n="8732"><seg>Mé una</seg> note lo squaraguito y<ex rend="italic">n</ex>ganoe:</l>
+                <l n="8732"><seg>Mé una</seg> note lo squaraguito y<ex rend="italic">n</ex>ganoe:<note xml:id="t8732"/></l>
                 <l n="8733"><seg>eio l'enga</seg>nay solo per serare li oche,</l>
                 <l n="8734"><seg>e sy lo pre</seg>ndỳ ch'el non se guardava da m<ex rend="italic">i</ex>e,<note xml:id="t8734"/></l>
                 <l n="8735"><seg>e sy me</seg> feze dire lo vero e tuta la mainera<note xml:id="t8735"/></l>
@@ -12772,7 +12771,7 @@
                     quanto.</l>
                 <l n="8803"><seg>Com homo</seg> de molto pocha sienzia</l>
                 <l n="8804"><seg>ingano</seg> receve del diverso presente;<note xml:id="t8804"/></l>
-                <l n="8805"><seg>per l'altr</seg>uy ridre el se vergognâ spramente;<note xml:id="t8805"/></l>
+                <l n="8805"><seg>per l'altr</seg>uy ridre el se vergogna aspramente;<note xml:id="t8805"/></l>
                 <l n="8806"><anchor resp="Rajna" n="8775"/><seg>cosỳ feze lo</seg> <ex rend="italic">con</ex>te quando el vite che
                     niente no<ex rend="italic">n</ex> prende:</l>
                 <l n="8807"><seg>retrase-se y<ex rend="italic">n</ex>dr</seg>é <ex rend="italic">con</ex> la man
@@ -12798,7 +12797,7 @@
                 <l n="8821">Cosỳ se'n vano p<ex rend="italic">er</ex> lo dese<ex
                     rend="italic">r</ex>to paiese,<note xml:id="t8821"/></l>
                 <l n="8822">lo bon Guielmo, apresso luy Ugo <seg>lo zentile</seg>;</l>
-                <l n="8823"><milestone n="134R" unit="fol."/><seg>et Enias com lo falso sperito</seg></l>
+                <l n="8823"><milestone n="134R" unit="fol."/><seg>et Enias com lo falso sperito</seg><note xml:id="t8823"/></l>
                 <l n="8824"><seg>vano dedreto como li passy pizole.</seg></l>
                 <l n="8825"><anchor resp="Rajna" n="8785"/><seg>Tanto caminò de note et de zorno</seg><note xml:id="t8825"/></l>
                 <l n="8826"><seg>che lor arivono deso</seg>pra el maro <seg>a la riva</seg></l>
@@ -12820,7 +12819,7 @@
                     vixo,</l>
                 <l n="8838"><seg>e santo</seg> Guielmo apresso luy l'asenta,</l>
                 <l n="8839"><seg>et Enea</seg>s davante soy pedy se mise.</l>
-                <l n="8840"><anchor resp="Rajna" n="7880"/><seg>E quelo</seg> chi avea sembiante de pelegrino</l>
+                <l n="8840"><anchor resp="Rajna" n="7880"/><seg>E quelo</seg> chi avea sembiante de pelegrino<note xml:id="t8840"/></l>
                 <l n="8841"><seg>se rem</seg>ese dedreto e tazea e stea com muto.</l>
                 <l n="8842"><seg>La nave</seg> se parte, ancha y<ex rend="italic">n</ex>stormento no<ex
                     rend="italic">n</ex> rechise;<note xml:id="t8842"/></l>
@@ -12904,7 +12903,7 @@
                         rend="italic">er</ex> letura:</seg></l>
                 <l n="8902"><seg>'francha yustizia per</seg> la <seg>desmesura'</seg>,</l>
                 <l n="8903"><seg>e che da questo se</seg> guarde la umana <seg>natura</seg></l>
-                <l n="8904"><seg>dapre</seg>sso soa morte d'entrare y<ex rend="italic">n</ex> ques<seg>te ardure</seg>,<note xml:id="t8904"/></l>
+                <l n="8904"><seg>dapre</seg>sso soa morte d'entrare y<ex rend="italic">n</ex> queste<seg> ardure</seg>,<note xml:id="t8904"/></l>
                 <l n="8905"><seg>ché</seg> may no<ex rend="italic">n</ex>n-ense chy pasa la pentura."</l>
             </lg>
             <lg type="laisse" n="353">
@@ -12920,7 +12919,7 @@
                 <l n="8912">quela altra porta, chi à quel drago<ex rend="italic">n</ex> vermillio </l>
                 <l n="8913">y<ex rend="italic">n</ex>coronato a la guissa d'un re.</l>
                 <l n="8914">Per quela porta entrano quily de la leze</l>
-                <l n="8915">che a Yh<ex rend="italic">es</ex>ù Criste no<ex rend="italic">n</ex> porta amor né fede<note xml:id="t8905"/></l>
+                <l n="8915">che a Yh<ex rend="italic">es</ex>ù Criste no<ex rend="italic">n</ex> porta amor né fede<note xml:id="t8915"/></l>
                 <l n="8916"><anchor resp="Rajna" n="8875"/>e chi lo meteno y<ex rend="italic">n</ex> croze apresso sye,<note xml:id="t8916"/></l>
                 <!-- Rajna notebook 139 verso -->
                 <l n="8917">et a<ex rend="italic">n</ex>cora atendeno a lo mesazo sacreto,</l>
@@ -12935,7 +12934,7 @@
                         rend="italic">n</ex>segna:</l>
                 <l n="8923">la terza porta sopra quela tore alta<seg>na</seg>,</l>
                 <l n="8924">che segneficha quelo lion che regregn<seg>a</seg>,<note xml:id="t8924"/></l>
-                <l n="8925">questo altro, che resemia a my chi à al viso <seg>una mo<ex rend="italic"
+                <l n="8925">questo altro, che resemia a my chi à, al viso, <seg>una mo<ex rend="italic"
                     >n</ex>tagna</seg>?"<note xml:id="t8925"/></l>
                 <l n="8926"><anchor resp="Rajna" n="8885"/>"Per quela porta on' tu vedy quela ysegn<seg>a</seg>,"</l>
                 <l n="8927">dize Eneas, "y<ex rend="italic">n</ex>trare lỳ <ex rend="italic"
@@ -12955,7 +12954,7 @@
             <lg type="laisse" n="355">
                 <head>Laisse 355</head>
                 <l n="8937">"<seg>Amicho," di</seg>ze elo, "la porta che tu vedy là,</l>
-                <l n="8938"><seg>quelo</seg> che più posite com soy piè la versario<note xml:id="t8938"/></l>
+                <l n="8938"><seg>quelo</seg> che più posite com soy piè la versariò<note xml:id="t8938"/></l>
                 <l n="8939"><seg>quando p</seg>er la via de nuy morire degnà,</l>
                 <l n="8940"><seg>zò fu a</seg> quel tempo che l'enferno despolià</l>
                 <l n="8941"><anchor resp="Rajna" n="8900"/><seg>lo bon</seg> Profeta. Promeramente s'arestà</l>
@@ -12964,8 +12963,8 @@
                         >n</ex> se serà,</l>
                 <l n="8944"><seg>fina a</seg> quel zorno che y<ex rend="italic">n</ex> Josafat farà<note xml:id="t8944"/></l>
                 <l n="8945"><seg>la gran</seg>de [...], e la yustizia ch'el farà,<note xml:id="t8945"/></l>
-                <l n="8946"><anchor resp="Rajna" n="8905"/><seg>uando</seg> tuty ly morty tuty ly resusitarà,</l>
-                <l n="8947"><seg>el cor</seg>po et anima tuty y<ex rend="italic">n</ex>semble y<ex rend="italic">n</ex>sirà.<note xml:id="t8947"/></l>
+                <l n="8946"><anchor resp="Rajna" n="8905"/><seg>uando</seg> tuty ly morty tuty ly resusitarà:</l>
+                <l n="8947"><seg>el cor</seg>po et anima tuty y<ex rend="italic">n</ex>semble serà.<note xml:id="t8947"/></l>
                 <l n="8948"><seg>Quily</seg> ch'è là dedentro rechiusy <ex rend="angle">serà</ex><note xml:id="t8948"/></l>
                 <!-- Rajna notebook 140 recto -->
                 <l n="8949"><seg>la por</seg>ta y<ex rend="italic">n</ex> serà drito, niun possa lỳ no<ex
@@ -13008,7 +13007,7 @@
                 <l n="8976"><anchor resp="Rajna" n="8935"/>e de altre tere stranie asay n'oldia."</l>
                 <l n="8977">Dize lo santo sperito, "Avante m'en voie </l>
                 <l n="8978">al nome de Dio et santa croze.<note xml:id="t8978"/></l>
-                <l n="8979">Como el sole fa desleguare la neve<note xml:id="t8959"/></l>
+                <l n="8979">Como el sole fa desleguare la neve<note xml:id="t8979"/></l>
                 <l n="8980">ch'el no<ex rend="italic">n</ex> apresia soue frotole né soue befe</l>
                 <!-- Rajna notebook 140 verso -->
                 <l n="8981"><anchor resp="Rajna" n="8940"/>tute y<ex rend="italic">n</ex>semele faray stare tute cosse</l>
@@ -13017,7 +13016,7 @@
                 <l n="8984">de venire <ex rend="italic">con</ex> ty, zentil sperito e cortese,</l>
                 <l n="8985">ché y<ex rend="italic">n</ex> toa via, onda yo sono ancora me piaze;</l>
                 <l n="8986"><anchor resp="Rajna" n="8945"/>feze meravilia el bon brando vianese.</l>
-                <l n="8987">E toua vivan<ex rend="angle">te</ex> ariva y<ex rend="italic">n</ex> ly paiesse<note xml:id="t8987"/></l>
+                <l n="8987">E·toua vivan<ex rend="angle">te</ex> ariva y<ex rend="italic">n</ex> ly paiesse<note xml:id="t8987"/></l>
                 <l n="8988">quelo diavlo chy feze tal beffa.</l>
                 <l n="8989">Ora che tu sey y<ex rend="italic">n</ex> quela parte<note xml:id="t8989"/></l>
                 <l n="8990">de sperity perduty, zà dotar no<ex rend="italic">n</ex> dovisse;<note xml:id="t8990"/></l>
@@ -13074,12 +13073,11 @@
                     honesto,</l>
                 <l n="9028">"<seg>no<ex rend="italic">n</ex> ma</seg> de <seg>c</seg>ri<seg>de</seg> e de pianzere e de tempesta?"<note xml:id="t9028"/></l>
                 <l n="9029"><seg>Alora li respond</seg>e Eneas molto presto:</l>
-                <l n="9030"><milestone n="137V" unit="fol."/><seg>"Perché lor sono segury che tuto
-                    so tempo lì starano</seg><note xml:id="t9030"/></l>
+                <l n="9030"><milestone n="137V" unit="fol."/><seg>"Perché lor sono segury che tuto so tempo lì starano</seg><note xml:id="t9030"/></l>
                 <l n="9031"><anchor resp="Rajna" n="8990"/><seg>non farano may che quỳ nula movesta</seg></l>
                 <l n="9032"><seg>fora quel zorno che l'Altisima Podestà</seg></l>
                 <l n="9033"><seg>farà sopra lor la doloros</seg>sa y<ex rend="italic">n</ex>qu<seg>esta</seg>,</l>
-                <l n="9034"><seg>quando sera</seg>no misy costoro a le fen<seg>estre</seg></l>
+                <l n="9034"><seg>quando sera</seg>no misy costoro a le fen<seg>estre</seg><note xml:id="t9034"/></l>
                 <l n="9035"><seg>possa</seg> tornarano com la terena ve<seg>sta</seg><note xml:id="t9035"/></l>
                 <l n="9036"><anchor resp="Rajna" n="8995"/><seg>e re</seg>dopiarà a lor el dolo e lor molesta,</l>
                 <l n="9037">esere voraveno perzò anchora a nasere.</l>
@@ -13091,7 +13089,7 @@
                         rend="italic">con</ex>te Ugone;</l>
                 <l n="9040">Guielmo li guida chy fo al primer fronte.</l>
                 <l n="9041"><anchor resp="Rajna" n="9000"/>El <ex rend="italic">con</ex>te dize, "Eneas, zentil fradel e
-                    barone,<note xml:id="t9040"/></l>
+                    barone,<note xml:id="t9041"/></l>
                 <l n="9042">credite che may ysirò de quỳ né aver perdone?"<note xml:id="t9042"/></l>
                 <!-- Rajna notebook 141 verso -->
                 <l n="9043">Coluy se tasse, no<ex rend="italic">n</ex> dize né sỳ né non,</l>
@@ -13099,7 +13097,7 @@
                 <l n="9045">San Guielmo dize, "Y<ex rend="italic">n</ex> tal oquisione</l>
                 <l n="9046"><anchor resp="Rajna" n="9005"/>no<ex rend="italic">n</ex> doverisse y<ex rend="italic"
                     >n</ex>trare né ty né teren homo.</l>
-                <l n="9047">Se costuy te s<ex rend="italic">er</ex>eve per devina cassone,</l>
+                <l n="9047">Se costuy te se<ex rend="italic">r</ex>eve per devina cassone,<note xml:id="t9047"/></l>
                 <l n="9048">verso luy doverisse lavorare cosỳ che ly piazese lo son<seg>e</seg>;<note xml:id="t9048"/></l>
                 <l n="9049">confortare costuy, e no·l metre y<ex rend="italic">n</ex>
                     sospezione.</l>
@@ -13129,7 +13127,7 @@
                 <l n="9067"><seg>li chativy vedo a duy et</seg> a try alozare,</l>
                 <l n="9068"><seg>zasere com mord</seg>ente vespre et verme grande.</l>
                 <l n="9069"><seg>Le manza tu</seg>to el suo corpo e desfar-lo</l>
-                <l n="9070"><seg>ly piedy, li g</seg>a, e le man e la lumera,<note xml:id="t9070"/></l>
+                <l n="9070"><seg>ly piedy, li g</seg>a', e le man e la lumera,<note xml:id="t9070"/></l>
                 <l n="9071"><anchor resp="Rajna" n="9030"/><seg>né da qu</seg>este vespre no<ex rend="italic">n</ex>n-àno posanza y<ex
                     rend="italic">n</ex>trega,<note xml:id="t9071"/></l>
                 <l n="9072"><seg>da lor</seg> non se pono defendre p<ex rend="italic">er</ex> lor cativeria,</l>
@@ -13148,7 +13146,7 @@
             <lg type="laisse" n="361">
                 <head>Laisse 361</head>
                 <l n="9082"><seg>Hugo<ex rend="italic">n</ex></seg> sospira e dize, "O alta Paterna,</l>
-                <l n="9083"><seg>com la</seg> justizia siè grande chy ve governa!</l>
+                <l n="9083"><seg>com la</seg> justizia siè grande chy ve governa!<note xml:id="t9083"/></l>
                 <l n="9084"><seg>Dolente</seg> è coluy che y<ex rend="italic">n</ex> tal cassa se y<ex
                     rend="italic">n</ex>verna,<note xml:id="t9084"/></l>
                 <l n="9085"><seg>el è felo</seg>na stanzia e de falsa taberna.</l>
@@ -13177,7 +13175,7 @@
                         >con</ex>tra Dio</l>
                 <l n="9103">la permenable gloria no<ex rend="italic">n</ex> vederano:</l>
                 <!-- Rajna notebook 142 verso -->
-                <l n="9104">onidỳ le àno le veste e la gran nomena<ex rend="italic">n</ex>za ch' eli
+                <l n="9104">onidy le àno le veste e la gran nomena<ex rend="italic">n</ex>za ch' eli
                     àno.<note xml:id="t9104"/></l>
                 <l n="9105">Dolente coloro che quỳ entrarano,</l>
                 <l n="9106"><anchor resp="Rajna" n="9065"/>ché una parte de zente ancora vivy sono,<note xml:id="t9106"/></l>
@@ -13219,12 +13217,12 @@
                 <!-- Rajna notebook 143 recto -->
                 <l n="9136"><anchor resp="Rajna" n="9100"/><seg>Quelo respo</seg>nde, che no<ex rend="italic">n</ex> stete miga
                     vilane:<note xml:id="t9136"/></l>
-                <l n="9137">"<seg>Color fon</seg>o zugadore e fioly de putana<note xml:id="t9137"/></l>
+                <l n="9137">"<seg>Color fon</seg>o zugadore e fioly de putana</l>
                 <l n="9138"><seg>che altru</seg>y s<ex rend="italic">er</ex>vite solo p<ex rend="italic"
                     >er</ex> esere rofiane<note xml:id="t9138"/></l>
                 <l n="9139"><seg>e de nove</seg>le portano apresso e da luntane.<note xml:id="t9139"/></l>
-                <l n="9140"><seg>La maz</seg>or parte siè bosie et y<ex rend="italic">n</ex>gane;</l>
-                <l n="9141"><anchor resp="Rajna" n="9105"/><seg>de la lor</seg> pena podite vedere lo certane</l>
+                <l n="9140"><seg>La maz</seg>or parte siè bosie et y<ex rend="italic">n</ex>gane;<note xml:id="t9140"/></l>
+                <l n="9141"><anchor resp="Rajna" n="9105"/><seg>de la lor</seg> pena podite vedere lo certane<note xml:id="t9141"/></l>
                 <l n="9142"><seg>a qual</seg> ben torna tuto zò che lor àno lavorato,</l>
                 <l n="9143"><seg>si sono</seg> parente de zò che lor vano lavorando."<note xml:id="t9143"/></l>
             </lg>
@@ -13324,7 +13322,8 @@
                 <l n="9216"><anchor resp="Rajna" n="9180"/><seg>a queri</seg>re zò che vole lo re topino,</l>
                 <l n="9217"><seg>pregar</seg> te volio p<ex rend="italic">er</ex> honor del tuo lignazo</l>
                 <l n="9218"><seg>che a m</seg>y perdone toa yra e·l tuo venino;</l>
-                <l n="9219"><seg>tuto zò</seg> ch'è l'omo no<ex rend="italic">n</ex> vale u<ex rend="italic">n</ex>n-a<ex rend="angle">n</ex>g<ex rend="angle">i</ex>oino,</l>
+                <l n="9219"><seg>tuto zò</seg> ch'è l'omo no<ex rend="italic">n</ex> vale u<ex rend="italic">n</ex>n-a<ex rend="angle">n</ex>g<ex rend="angle">i</ex>oino,
+                    <note xml:id="t9219"/></l>
                 <l n="9220"><seg>che lo dov</seg>eva domandare avante la mia fine."</l>
             </lg>
             <lg type="laisse" n="367">
@@ -13337,7 +13336,7 @@
                 <l n="9225"><seg>Dolente seria</seg> se niente te nossese."<note xml:id="t9225"/></l>
                 <l n="9226"><anchor resp="Rajna" n="9190"/><seg>Lo <ex rend="italic">con</ex>te luy gu</seg>arda com'el sta e como el
                     stia;<note xml:id="t9226"/></l>
-                <l n="9227"><seg>al departire u</seg>na preda desendea</l>
+                <l n="9227"><seg>al departire u</seg>na preda desendea<note xml:id="t9227"/></l>
                 <l n="9228"><milestone n="140V" unit="fol."/><seg>donda tremava tuty li danà e ly
                     tristy:</seg><note xml:id="t9228"/></l>
                 <l n="9229"><seg>sỳ como zascun p<ex rend="italic">er</ex> forore se smarise</seg></l>
@@ -13366,12 +13365,12 @@
                 <l n="9246"><anchor resp="Rajna" n="9210"/>y<ex rend="italic">n</ex> tuo altorio siè lo Re del
                     paradisso.</l>
                 <l n="9247">Tu sey senza colpa et elo serà el <seg>m</seg>al ven<seg>uto</seg>,<note xml:id="t9247"/></l>
-                <l n="9248">ché lo pechà deslialtà si à luy com<seg>esso</seg>.</l>
+                <l n="9248">ché lo pechà deslialtà si à luy com<seg>esso</seg>.<note xml:id="t9248"/></l>
                 <l n="9249">Dio vole che <ex rend="italic">com</ex>plisse zò che ay tanto
                     r<seg>e</seg>c<seg>h</seg>esto."</l>
                 <l n="9250">Lo <ex rend="italic">con</ex>te d'Alvergna a Dio ne rende m<seg>ar</seg>zede</l>
                 <l n="9251"><anchor resp="Rajna" n="9215"/>e possa se mete avante <ex rend="italic">con</ex> <num rend="smallcaps">.m.</num><hi rend="super">o</hi> pasy
-                    p<seg>iz</seg>oly.</l>
+                    p<seg>iz</seg>oly.<note xml:id="t9251"/></l>
                 <l n="9252">Tanto àno chaminà p<ex rend="italic">er</ex> poze e p<ex rend="italic"
                         >er</ex> vale</l>
                 <l n="9253">ché arivà sono sì lonze che mostrà li àno le cri<seg>de</seg><note xml:id="t9253"/></l>
@@ -13419,7 +13418,7 @@
                 <l n="9287">et umana forma era quel desopra.<note xml:id="t9287"/></l>
                 <l n="9288">Braia<ex rend="italic">n</ex>do vene p<ex rend="italic">er</ex> tropo
                     grande orore<note xml:id="t9288"/></l>
-                <l n="9289">che tuta la tera venea dentorno;<note xml:id="t9289"/></l>
+                <l n="9289">ché tuta la tera venea dentorno;<note xml:id="t9289"/></l>
                 <l n="9290">tremare ne feze, zò resembia a gra<ex rend="italic">n</ex> forore;<note xml:id="t9290"/></l>
                 <l n="9291"><anchor resp="Rajna" n="9255"/>una sageta tene sopra un archo d'arbor;<note xml:id="t9291"/></l>
                 <l n="9292">à longo e' tole e piena; e' resomilia a fogo.<note xml:id="t9292"/></l>
@@ -13439,7 +13438,7 @@
                 <l n="9301"><anchor resp="Rajna" n="9265"/>cossỳ come pegore che fuzeno p<ex rend="italic">er</ex> paur<seg>e</seg></l>
                 <l n="9302"><milestone n="142R" unit="fol."/><seg>dezà e delà pur davante lo rio
                     pastore,</seg><note xml:id="t9302"/></l>
-                <l n="9303"><seg>prendre vole e lasa la milliore,</seg><note xml:id="t9303"/></l>
+                <l n="9303"><seg>prendre vole [...] e lasa la milliore,</seg><note xml:id="t9303"/></l>
                 <l n="9304"><seg>cossỳ quele anime no<ex rend="italic">n</ex>n-avea niun secorso:</seg></l>
                 <l n="9305"><seg>y<ex rend="italic">n</ex> l'aqua se butano qua</seg>ndo 'le vedeno el <seg>so
                     cazadore</seg>.</l>
@@ -13483,14 +13482,14 @@
                 <l n="9334"><seg>lo sagitario com t</seg>uto l'archo atosegado:<note xml:id="t9334"/></l>
                 <l n="9335"><milestone n="142V" unit="fol."/><seg>"A vuy," crida, "vuy cosỳ non
                     pasarite."</seg><note xml:id="t9335"/></l>
-                <l n="9336"><anchor resp="Rajna" n="9300"/><seg>Alora lasò andar la sageta y<ex rend="italic">n</ex>penà;</seg></l>
-                <l n="9337"><seg>desopra la prossa de la nave fo arivà</seg></l>
+                <l n="9336"><anchor resp="Rajna" n="9300"/><seg>Alora lasò andar la sageta y<ex rend="italic">n</ex>penà;</seg><note xml:id="t9336"/></l>
+                <l n="9337"><seg>desopra la prossa de la nave fo arivà</seg><note xml:id="t9337"/></l>
                 <l n="9338"><seg>e fiame e fogo n'è</seg> tuto alum<seg>inà.</seg></l>
                 <l n="9339"><seg>Le sperite so</seg>no y<ex rend="italic">n</ex> fiame tute <ex rend="italic"
                         >com</ex>prese;</l>
-                <l n="9340"><seg>ser</seg>pente <ex rend="italic">et</ex> verme zà vite asae;</l>
-                <l n="9341"><anchor resp="Rajna" n="9305"/>tuto lo do[v]ere, <ex rend="italic">et</ex> fe' alor portare,<note xml:id="t9341"/></l>
-                <l n="9342">e la galeia corando se n'era andata</l>
+                <l n="9340"><seg>ser</seg>pente <ex rend="italic">et</ex> verme zà vite asae</l>
+                <l n="9341"><anchor resp="Rajna" n="9305"/>tuto lo dollere, <ex rend="italic">et</ex> fe' a lor portare.<note xml:id="t9341"/></l>
+                <l n="9342">E la galeia corando se n'era andata</l>
                 <l n="9343">cosỳ zoiosso com quelo che n'avea asae.<note xml:id="t9343"/></l>
                 <l n="9344">Quelo chi avea l'archo avè Guielmo guardato:</l>
                 <l n="9345">"E vuy, chy state che tal clarità guastate?</l>
@@ -13555,7 +13554,7 @@
                 <!-- Rajna notebook 147 recto -->
                 <l n="9393"><seg>E luy respo</seg>nde com sembiate piatosso,</l>
                 <l n="9394">"<seg>No<ex rend="italic">n</ex>n-azo</seg> paura, mé ben sonto vergognosso</l>
-                <l n="9395"><seg>de querire b</seg>evere donda yo son besognosso.<note xml:id="t9395"/></l>
+                <l n="9395"><seg>de querire b</seg>evere donda yo son bes<ex rend="angle">o</ex>gnosso.<note xml:id="t9395"/></l>
                 <l n="9396"><seg>Per pocho che</seg> no<ex rend="italic">n</ex> mora de sede,</l>
                 <l n="9397"><anchor resp="Rajna" n="9360"/><seg>mé questo no<ex rend="italic">n</ex></seg>n-è locho d'esere tropo
                     d'estro;<note xml:id="t9397"/></l>
@@ -13583,7 +13582,7 @@
                 <l n="9414">Sageta d'archo sì tosto no<ex rend="italic">n</ex> se descrocha,</l>
                 <l n="9415">né nula arend<ex rend="angle">in</ex>e quando desira la cossa<note xml:id="t9415"/></l>
                 <l n="9416">com quelo pasa tuty li dolore e strete.</l>
-                <l n="9417"><anchor resp="Rajna" n="9380"/>Ançe che arivase Charon onda el dovea,</l>
+                <l n="9417"><anchor resp="Rajna" n="8380"/>Ançe che arivase Charon onda el dovea,</l>
                 <l n="9418">lo vin portò donda ch' e·vasal stete.<note xml:id="t9418"/></l>
             </lg>
             <lg type="laisse" n="374">
@@ -13657,7 +13656,7 @@
                 <l n="9469"><seg>e scura e tenelnbrossa</seg> de c<seg>hiarità pura e mo<ex rend="italic"
                     >n</ex>da</seg></l>
                 <l n="9470"><seg>piena d'ani</seg>me tuta a dolorosy guaie,</l>
-                <l n="9471"><seg>che</seg> de braire l'una a l'altra responde:<note xml:id="t9471"/></l>
+                <l n="9471"><seg>ché</seg> de brai[r]e l'una a l'altra responde:<note xml:id="t9471"/></l>
                 <l n="9472"><anchor resp="Rajna" n="9435"/>"<seg>A</seg>nchora no<ex rend="italic">n</ex> fose nato quando tal pena
                     m'a<seg>bonda</seg>."</l>
                 <l n="9473">Lor dizeno, "Ay, Guielmo, fradelo nato de <seg>Zironda</seg>,<note xml:id="t9473"/></l>
@@ -13688,7 +13687,7 @@
                 <l n="9490">Quyly vano avante zossa p<ex rend="italic">er</ex> una scala;</l>
                 <l n="9491">como più vano avante più perdeno la lus<seg>e</seg>.</l>
                 <l n="9492"><anchor resp="Rajna" n="9455"/>Cossỳ com lo maro fa fortuna quando è 'lo <seg>più corezado</seg>,<note xml:id="t9492"/></l>
-                <l n="9493">pieno de tormente et vente <ex rend="italic">et</ex> de hore,</l>
+                <l n="9493">pieno de tormente et vente <ex rend="italic">et</ex> de hore,<note xml:id="t9493"/></l>
                 <l n="9494">gran noia ly fazea ly vente quando l<seg>à i tocha</seg>;</l>
                 <l n="9495">che per pocho no<ex rend="italic">n</ex> ly fazea tornar y<ex
                         rend="italic">n</ex> dr<seg>eto</seg>:</l>
@@ -13742,7 +13741,7 @@
                 <l n="9530"><seg>Mé yo penso tu</seg>to altramente:<note xml:id="t9530"/></l>
                 <l n="9531"><seg>che vale a estoro av</seg>er confortamento<note xml:id="t9531"/></l>
                 <l n="9532"><anchor resp="Rajna" n="9495"/><milestone n="145V" unit="fol."/><seg>ché la lor speranza credo
-                    che sia niente,</seg></l>
+                    che sia niente,</seg><note xml:id="t9532"/></l>
                 <l n="9533"><seg>com de coluy chy chaza, niente no<ex rend="italic">n</ex> prende."</seg></l>
                 <l n="9534"><seg>Y<ex rend="italic">n</ex> quela lagremò Ugo<ex rend="italic">n</ex>
                     piatosamente.</seg></l>
@@ -13753,7 +13752,7 @@
             <lg type="laisse" n="378">
                 <head>Laisse 378</head>
                 <l n="9538"><seg>Co</seg>sỳ se'n vano per mezo la tenembre,</l>
-                <l n="9539">Ugo<ex rend="italic">n</ex> domandò Aneas che lor guida:<note xml:id="t9539"/></l>
+                <l n="9539">Ugo<ex rend="italic">n</ex> domandò Âneas che lor guida:<note xml:id="t9539"/></l>
                 <l n="9540">"Adoncha era ben vero, se tu aie,<note xml:id="t9540"/></l>
                 <l n="9541">che elo fo zà de questa compagnia</l>
                 <l n="9542"><anchor resp="Rajna" n="9505"/>Adam, lỳ ge fo com altry de santa vita?"<note xml:id="t9542"/></l>
@@ -14029,7 +14028,7 @@
                 <l n="9738"><seg>molty ne son</seg>o y<ex rend="italic">n</ex>coronaty, com pare a lor
                         senbia<ex rend="italic">n</ex>te.</l>
                 <!-- Rajna notebook 152 verso -->
-                <l n="9739"><seg>Li diavoly li van</seg>o forte y<ex rend="italic">n</ex>calzando;<note xml:id="t9739"/></l>
+                <l n="9739"><seg>Li diavoly li van</seg>o forte y<ex rend="italic">n</ex>calzando;</l>
                 <l n="9740"><seg>quisty se'n van</seg>o com lor pono defendand<seg>o</seg>.<note xml:id="t9740"/></l>
                 <l n="9741"><seg>Bataie fano</seg> meraviosse <ex rend="italic">et</ex> grande,</l>
                 <l n="9742"><anchor resp="Rajna" n="9705"/><seg>che de longo</seg> li oldea più de doue lige veramente.</l>
@@ -14058,7 +14057,7 @@
                 <l n="9761">homo che fosse da duy <ex rend="angle">dỳ</ex> fose <ex rend="italic">com</ex>batente<note xml:id="t9761"/></l>
                 <l n="9762"><anchor resp="Rajna" n="9725"/>senza agustare né reposar niente</l>
                 <l n="9763">pocha alena de' avere veramente.</l>
-                <l n="9764">E chy l'asalta quando el sta ben lente</l>
+                <l n="9764">E chy l'asalta quando el sta ben lente<note xml:id="t9764"/></l>
                 <l n="9765">soua defesa vale men che d'un fante;</l>
                 <l n="9766">perzò pò tu dire che l'ovra fo y<ex rend="italic">n</ex> dormante.</l>
                 <l n="9767"><anchor resp="Rajna" n="9730"/>Gra<ex rend="italic">n</ex> prodeza no<ex rend="italic">n</ex> fo
@@ -14116,7 +14115,7 @@
                 <l n="9804"><seg>Pasemo ava</seg>nte, no<ex rend="italic">n</ex> lo vole più guardare."</l>
                 <l n="9805"><seg>Azoché elo</seg> crede del tuto oltrapasare,</l>
                 <l n="9806"><seg>tuto y<ex rend="italic">n</ex> semb</seg>ianza d'una dona dal vixo chiaro</l>
-                <l n="9807"><anchor resp="Rajna" n="9770"/><seg>perché vene</seg>va per lor y<ex rend="italic">n</ex>contrare.<note xml:id="t9807"/></l>
+                <l n="9807"><anchor resp="Rajna" n="9770"/><seg>perché vene</seg>va per lor y<ex rend="italic">n</ex>contrare.</l>
                 <l n="9808"><seg>Tebaldo l'en</seg>calzò, zà la crede atrovare:<note xml:id="t9808"/></l>
                 <l n="9809"><seg>vendechare se'n</seg> vole, mé no<ex rend="italic">n</ex> pò niente atrovare</l>
                 <l n="9810"><seg>che la ventur</seg>a adoncha li press'è a falare.</l>
@@ -14126,7 +14125,7 @@
                 <l n="9814"><milestone n="150V" unit="fol."/><seg>Lor vene a luy, per amore le
                     riquere:</seg><note xml:id="t9814"/></l>
                 <l n="9815"><seg>"Ben venga, mio drudo e mio amore e spero,</seg></l>
-                <l n="9816"><seg>aidate-<ex rend="angle">me</ex> de questo vostro aversario."</seg><note xml:id="t9816"/></l>
+                <l n="9816"><seg>aidate-<ex rend="angle">me</ex>* de questo vostro aversario."</seg><note xml:id="t9816"/></l>
             </lg>
             <lg type="laisse" n="388">
                 <head>Laisse 388</head>
@@ -14201,12 +14200,12 @@
                 <l n="9870"><seg>El fo homo</seg> per sy, a tuty el vose <ex rend="italic">con</ex>trastare;<note xml:id="t9870"/></l>
                 <l n="9871"><seg>nesun ma</seg>zore de luy n'amò un zorno y<ex rend="italic">n</ex>trego;</l>
                 <l n="9872"><seg>alora el s'avè</seg> a desertare selongo el suo lavorare.<note xml:id="t9872"/></l>
-                <l n="9873"><anchor resp="Rajna" n="9835"/><seg>El remarà e</seg> nuy oltra volemo andare."</l>
+                <l n="9873"><anchor resp="Rajna" n="9835"/><seg>El remarà e</seg> nuy oltra volemo andare."<note xml:id="t9873"/></l>
             </lg>
             <lg type="laisse" n="390">
                 <head>Laisse 390</head>
                 <l n="9874"><seg>De lỳ se par</seg>te Ugo senza arestasone:</l>
-                <l n="9875"><seg>luy e sou</seg>a compagnia se'n vene de rondone.</l>
+                <l n="9875"><seg>luy e sou</seg>a compagnia se'n vene de rondone.<note xml:id="t9875"/></l>
                 <l n="9876"><seg>Molte vale e t</seg>ere pasono tute a gra<ex rend="italic">n</ex> fusone,</l>
                 <l n="9877"><seg>en tute y lochy</seg> trovano malvase guarisone,</l>
                 <l n="9878"><anchor resp="Rajna" n="9840"/><seg>niun locho no<ex rend="italic">n</ex> tro</seg>vono al grande cridore
@@ -14258,7 +14257,7 @@
                         >n</ex><seg>za valente</seg></l>
                 <l n="9912">quando el serà requesto, elo li dir<seg>à el tuto verame<ex rend="italic"
                         >n</ex>te</seg>,</l>
-                <l n="9913"><anchor resp="Rajna" n="9875"/>zò ch'el avea trovà per ovra e pe<seg>r sembiante.</seg><note xml:id="t9875"/></l>
+                <l n="9913"><anchor resp="Rajna" n="9875"/>zò ch'el avea trovà per ovra e pe<seg>r sembiante.</seg><note xml:id="t9913"/></l>
                 <l n="9914"><milestone n="152R" unit="fol."/><seg>Per questa chasone fo lo <ex
                     rend="italic">con</ex>te tropo parlente;</seg><note xml:id="t9914"/></l>
                 <l n="9915"><seg>Guielmo ben lo sa, perzò no·l va reprendando,</seg></l>
@@ -16968,7 +16967,7 @@
                 <l n="11819"><anchor resp="Rajna" n="11760"/><seg>de l'ompe</seg>rio, Âlimagne ne fo fato lo done,</l>
                 <l n="11820"><seg>et loro lo re</seg>ceveno a Dio benedizione;<note xml:id="t11820"/></l>
                 <l n="11821"><seg>zascun posa se</seg> meraviò de tal lizione.</l>
-                   <l n="11822"><seg>La corte era <ex rend="angle">s</ex>ba</seg>ndita senza demorasone,<note xml:id="t11822"/></l>
+                <l n="11822"><seg>La corte era <ex rend="angle">s</ex>ba</seg>ndita senza demorasone,<note xml:id="t11822"/></l>
                 <l n="11823"><milestone n="183V" unit="fol."/><seg>zascun retorna verso de soy paiesse.</seg></l>
                 <l n="11824"><anchor resp="Rajna" n="11765"/> <seg>Altre ne fono alegre altre ne fo dolente;</seg></l>
                 <l n="11825"><seg>d'oncha non vite tal perzeda zamay homo vive<ex rend="italic">n</ex>te.</seg></l>
