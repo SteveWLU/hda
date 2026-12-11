@@ -187,7 +187,7 @@
         
           <div id="reconstruction">
               <label class="switch">
-                  <input type="checkbox" name="rajna-reconstruction" unchecked>
+                  <input class="toggleDiv" type="checkbox" name="rajna-reconstruction">
                   <div class="slider round"></div>
               </label> Rajna Reconstruction
           </div>
@@ -215,7 +215,7 @@
         
           <div id="rajna-toggle">
               <label class="switch">
-                  <input class="toggleDiv" type="checkbox" name="rajna-notebook" id="rajna" value= "openseadragon2" checked>
+                  <input class="toggleDiv" type="checkbox" name="rajna-notebook" id="rajna" value="openseadragon2" unchecked>
                   <div class="slider round" for="rajna"></div>
               </label> Rajna Notebook
           </div>
@@ -223,7 +223,7 @@
         
           <div id="stengel-toggle">
               <label class="switch">
-                  <input class="toggleDiv" type="checkbox" name="stengel-pages" id="stengel" value="openseadragon3" checked>
+                  <input class="toggleDiv" type="checkbox" name="stengel-pages" id="stengel" value="openseadragon3" unchecked>
                   <div class="slider round" for="stengel"></div>
               </label> Stengel Notebook
           </div>
@@ -255,8 +255,8 @@
       <!-- Insert Mirador viewer and content -->
       <div class="col" id="openseadragon1"></div>
       
-      <div class="col" id="openseadragon2"></div>
-      <div class="col" id="openseadragon3"></div>   
+      <div class="col" id="openseadragon2" style="display:none;"></div>
+      <div class="col" id="openseadragon3" style="display:none;"></div>   
               
       <!-- Insert TEI Content-->
       <div class="col" id="TEI" data-milestone="338"></div>
@@ -420,8 +420,8 @@ var options = {
         "expanded_abbreviations":true,
         "show_french":true,
         "notes":true,
-        "stengel":true,
-        "rajna-notebook":true
+        "stengel":false,
+        "rajna-notebook":false
     };
 
  //Function to toggle abbreviations
@@ -509,6 +509,34 @@ $(".toggleDiv").change(function() {
   } else {
     $(`#${value}`).hide();
   }
+});
+
+// PERSIST CHECKBOX STATES ACROSS PAGES USING LOCAL STORAGE
+
+$(document).ready(function() {
+
+  // Restore previously saved checkbox states
+  $("input[type='checkbox']").each(function() {
+    var name = $(this).attr("name");
+    var savedState = localStorage.getItem("checkbox_" + name);
+
+    if (savedState !== null) {
+      $(this).prop("checked", savedState === "true");
+    }
+
+    // Save checkbox state whenever it changes
+    $(this).on("change", function() {
+      localStorage.setItem(
+        "checkbox_" + name,
+        $(this).is(":checked")
+      );
+    });
+
+  });
+
+  // Trigger existing toggle functions to apply saved settings
+  $("input[type='checkbox']").trigger("change");
+
 });
 
 </script>

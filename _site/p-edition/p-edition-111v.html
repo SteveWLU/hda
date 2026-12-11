@@ -180,7 +180,7 @@
         
           <div id="show-french">
               <label class="switch">
-                  <input type="checkbox" name="show-french" unchecked>
+                  <input type="checkbox" name="show-french" checked>
                   <div class="slider round"></div>  
           </div>
               </label> French
@@ -399,8 +399,8 @@ var options = {
         "expanded_abbreviations":true,
         "show_french":true,
         "notes":true,
-        "stengel":true,
-        "rajna-notebook":true
+        "stengel":false,
+        "rajna-notebook":false
     };
 
  //Function to toggle abbreviations
@@ -488,6 +488,34 @@ $(".toggleDiv").change(function() {
   } else {
     $(`#${value}`).hide();
   }
+});
+
+// PERSIST CHECKBOX STATES ACROSS PAGES USING LOCAL STORAGE
+
+$(document).ready(function() {
+
+  // Restore previously saved checkbox states
+  $("input[type='checkbox']").each(function() {
+    var name = $(this).attr("name");
+    var savedState = localStorage.getItem("checkbox_" + name);
+
+    if (savedState !== null) {
+      $(this).prop("checked", savedState === "true");
+    }
+
+    // Save checkbox state whenever it changes
+    $(this).on("change", function() {
+      localStorage.setItem(
+        "checkbox_" + name,
+        $(this).is(":checked")
+      );
+    });
+
+  });
+
+  // Trigger existing toggle functions to apply saved settings
+  $("input[type='checkbox']").trigger("change");
+
 });
 
 </script>
