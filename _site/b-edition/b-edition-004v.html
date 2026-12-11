@@ -424,7 +424,7 @@ $("input[name='show-french'").change(function(){
 
 // Function to turn notes div on/off 
 $("input[name='notes'").change(function(){
-  $("#edition-notes").toggle();
+  $("#edition-notes").toggle(this.checked);
   });
 
 // Function to turn stengel div on/off 
